@@ -1,0 +1,6 @@
+.ticks {
+  background-color: theme('colors.slate.200'); // использование переменных Tailwind в SCSS
+  &-active {
+    color: red;
+  }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Вёрстка</title>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+<!-- Подключаем шапку -->
+{{> header }}
+
+<!-- Тестовый блок с Tailwind-классами -->
+<section id="center" class="max-w-4xl mx-auto my-12 p-6 bg-white rounded-2xl shadow-md text-center">
+    <div class="hero flex justify-center gap-4 mb-6">
+        <!-- Пути к картинкам теперь пишем просто из папки public или src/assets -->
+        <img src="/src/assets/hero.png" class="base" width="170" height="179" alt="Hero">
+        <img src="/src/assets/javascript.svg" class="w-12 h-12" alt="JavaScript logo"/>
+        <img src="/src/assets/vite.svg" class="w-12 h-12" alt="Vite logo"/>
+    </div>
+    <div>
+        <!-- Стилизуем заголовки -->
+        <h1 class="text-4xl font-extrabold text-indigo-600 mb-2">Начало работы</h1>
+        <p class="text-slate-600">Теперь можно верстать прямо в <code
+                class="bg-slate-100 px-1.5 py-0.5 rounded text-sm font-mono text-pink-600">index.html</code></p>
+    </div>
+    <button id="counter" type="button"
+            class="mt-4 px-4 py-2 bg-indigo-600 text-white font-semibold rounded-lg shadow hover:bg-indigo-700 transition">
+        Кнопка
+    </button>
+</section>
+
+<div class="ticks"></div>
+
+<section id="next-steps" class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 p-6">
+    <div id="docs" class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+        <h2 class="text-xl font-bold mb-2">Documentation</h2>
+        <p class="text-slate-500 mb-4">Your questions, answered</p>
+        <ul class="space-y-2">
+            <li>
+                <a href="https://vite.dev" target="_blank"
+                   class="flex items-center gap-2 text-indigo-600 hover:underline">
+                    <img class="w-5 h-5" src="/src/assets/vite.svg" alt=""/>
+                    Explore Vite
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div id="social" class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+        <h2 class="text-xl font-bold mb-2">Connect with us</h2>
+        <p class="text-slate-500 mb-4">Join the Vite community</p>
+        <ul class="flex flex-wrap gap-3">
+            <li><a href="https://github.com" target="_blank"
+                   class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 rounded-md text-sm font-medium transition">GitHub</a>
+            </li>
+            <li><a href="https://vite.dev" target="_blank"
+                   class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 rounded-md text-sm font-medium transition">Discord</a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- Подключаем подвал -->
+{{> footer }}
+<script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
